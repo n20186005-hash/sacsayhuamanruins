@@ -1140,3 +1140,12 @@ body {
     padding: 1.25rem;
   }
 }
+
+/* Optional tour link */
+.tour-option { margin-top: 2rem; padding: 1.5rem; background: #fff; color: #202020; border: 1px solid #9a7a48; border-radius: 8px; }
+.tour-option h3 { margin: 0 0 .75rem; font-size: 1.3rem; }
+.tour-option p { line-height: 1.6; margin: 0 0 1rem; }
+.tour-option-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .8rem 1.2rem; border-radius: 5px; background: #173b35; color: #fff; font-weight: 700; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+.tour-option-link:focus-visible { outline: 3px solid #ad5b00; outline-offset: 3px; }
+.tour-option .tour-option-disclosure { margin: .75rem 0 0; font-size: .9rem; }
+@media (max-width: 600px) { .tour-option-link { display: flex; width: 100%; } }

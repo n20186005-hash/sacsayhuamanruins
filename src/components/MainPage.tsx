@@ -366,7 +366,8 @@ function Culture() {
 }
 
 function Visiting() {
-  const { t } = useLang();
+  const { t, locale } = useLang();
+  const tourUrl = import.meta.env.PUBLIC_VIATOR_CAMPAIGN_URL;
   const cards = [
     { title: t.visiting.hours.title, content: t.visiting.hours.content, note: t.visiting.hours.note },
     { title: t.visiting.price.title, content: t.visiting.price.content, note: t.visiting.price.note },
@@ -439,6 +440,15 @@ function Visiting() {
             </div>
           </div>
         </ScrollReveal>
+
+        {locale === "en" && tourUrl && (
+          <aside className="tour-option" aria-labelledby="tour-option-title">
+            <h3 id="tour-option-title">Optional guided Cusco city tour</h3>
+            <p>Visit Sacsayhuaman for about an hour along with Qorikancha, Q’enqo, Puka Pukara and Tambomachay. Transport and a bilingual guide are included; admission fees are separate. Check current details and language availability on Viator.</p>
+            <a className="tour-option-link" href={tourUrl} rel="sponsored noopener noreferrer" target="_blank">View this guided tour on Viator</a>
+            <p className="tour-option-disclosure">Affiliate link: we may earn a commission if you book.</p>
+          </aside>
+        )}
 
         <ScrollReveal>
           <div className="bring-section">
